@@ -1,0 +1,81 @@
+
+/*-------------------------------------------------------
+01. Variable css  
+---------------------------------------------------------*/
+
+.f-404 {
+	font-family: var(--font-viga);
+	font-weight: 400;
+	font-size: 400px;
+	line-height: 1;
+	text-transform: capitalize;
+	color: var(--clr-heading);
+	margin-bottom: 0;
+	span {
+		color: var(--clr-def);
+		line-height: 1;
+	}
+}
+
+.f-404-text {
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 28px;
+	text-transform: capitalize;
+	color: rgba(10, 9, 9, 0.7);
+}
+
+.page-404-wpr {
+	h2 {
+		font-weight: 400;
+		font-size: 36px;
+		line-height: 48px;
+		text-transform: capitalize;
+		color: var(--clr-heading);
+	}
+}
+
+.btn-404 {
+	padding: 15px 30px;
+	background: var(--clr-heading);
+	color: var(--clr-white);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 0px;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	border: none;
+	transition: all .5s ease;
+	display: inline-block;
+	&:hover {
+		color: var(--clr-def);
+		i {
+			svg {
+				fill: var(--clr-def);
+			}
+		}
+	}
+	i {
+		svg {
+			fill: var(--clr-white);
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

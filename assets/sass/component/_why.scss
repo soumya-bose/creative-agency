@@ -1,0 +1,51 @@
+/*-------------------------------------------------------
+29. Why css 
+---------------------------------------------------------*/
+
+//Why Choose us 1
+
+.why-vidz {
+    position: absolute;
+    bottom: 72px;
+    left: 50%;
+}
+
+
+//Why Choose 2
+
+.why-intsight {
+    width: 40%;
+}
+
+.why-intsight-man {
+    width: 64%;
+    position: absolute;
+    bottom: 0;
+    right: 20px;
+}
+
+.why-intsight-arrow {
+    position: absolute;
+    width: 18%;
+    bottom: 110px;
+    left: 90px;
+}
+
+.why-opt-element {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+	.why-opt-icon {
+		i {
+			svg {
+				width: 60px;
+				height: 60px;
+			}
+		}
+	}
+	.why-opt-desc {
+		h5 {
+			margin-bottom: 5px;
+		}
+	}
+}

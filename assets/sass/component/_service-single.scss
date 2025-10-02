@@ -1,0 +1,263 @@
+/*-------------------------------------------------------
+40. Service Single css 
+---------------------------------------------------------*/
+
+
+.service-slg-tt {
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+	color: #0A0909;
+	letter-spacing: 0.01em;
+	text-transform: capitalize;
+	opacity: 0.7;
+}
+
+.therapy-p-box {
+	text-align: center;
+	&:hover {
+		i {
+			background: var(--clr-def);
+			svg {
+				fill: var(--clr-white);
+			}
+		}
+	}
+	i {
+		height: 80px;
+		width: 80px;
+		line-height: 80px;
+		text-align: center;
+		display: inline-block;
+		background: var(--clr-bg);
+		border-radius: 50%;
+		margin-bottom: 2rem;
+		transition: all .5s ease;
+		svg {
+			fill: var(--clr-def-2);
+		}
+	}
+	h6 {
+		font-weight: 700;
+		font-size: 20px;
+		line-height: 30px;
+		letter-spacing: -0.015em;
+		text-transform: capitalize;
+	}
+	p {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 32px;
+	}
+}
+
+.support-list {
+	li {
+		display: flex;
+		align-items: center;
+		gap: 8px;	
+		i {
+			height: 15px;
+			width: 15px;
+			line-height: 15px;
+			text-align: center;
+			background: var(--clr-def);
+			color: var(--clr-white);
+			border-radius: 50%;
+			display: inline-block;
+			font-size: 8px;
+		}
+		span {
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 1;
+			display: inline-block;
+			color: var(--clr-heading);
+		}
+	}
+}
+
+.therapy-p {
+	.progress-wpr {
+		.progress-box {
+			h5 {
+				color: #222222;
+				font-weight: 400;
+				font-size: 14px;
+				line-height: 22px;
+				font-family: var(--font-1);
+				text-transform: capitalize;
+			}
+		}
+		.progress {
+			--bs-progress-bg: #E6E6E6 ;
+		}
+	}
+}
+
+.service-chobi-single {
+	img {
+		width: 100%;
+	}
+}
+
+//Service Sidebar
+
+.service-single-list {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	li {
+		display: flex;
+		align-items: center;
+		gap: 1.5rem;
+		font-weight: 500;
+		i {
+			font-size: 1.4rem;
+			color: var(--clr-def);
+		}
+	}
+}
+
+.service-klo {
+    background-color: transparent;
+	box-shadow: none;
+	border: 1px solid rgba(23, 8, 2,.3);
+}
+
+
+.service-sl-list {
+	li {
+		border: none;
+		border-bottom: 1px solid rgba(23, 8, 2,.3);
+		margin-bottom: 10px;
+		padding-bottom: 10px;
+		&:last-child {
+			margin-bottom: 0px;
+		}
+		&:hover {
+			border-bottom: 1px solid rgb(23, 8, 2);
+			a {
+				i {
+					color: var(--clr-heading);
+				}
+				span {
+					color: var(--clr-heading);
+				}
+			}
+		}
+		a {
+			display: flex;
+			align-items: center;
+			gap: 1rem;
+			i {
+				color: rgba(23, 8, 2,.3);
+				font-size: 8px;
+			}
+			span {
+				font-weight: 400;
+				font-size: 18px;
+				line-height: 1;
+				text-transform: capitalize;
+				color: rgb(23, 8, 2);
+				display: inline-block;
+			}
+		}
+	}
+}
+
+
+.ttt {
+	font-family: var(--font-1);
+	font-weight: 400;
+	font-size: 24px;
+	line-height: 34px;
+	text-transform: capitalize;
+	color: #000248;
+}
+
+.ttt-h5 {
+	font-family: var(--font-1);
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 30px;
+	text-transform: capitalize;
+	color: #000248;
+}
+
+.service-brc-list {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	li {
+		padding: 20px 15px;
+		border: 1px solid #e2e2e2;
+		a {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			.brc-text {
+				font-weight: 400;
+				font-size: 18px;
+				line-height: 22px;
+				text-transform: capitalize;
+				color: #000248;
+				display: inline-block;
+			}
+		}
+	}
+}
+
+
+.service-img-sidebar {
+	padding: 50px 70px 50px 40px;
+	h3 {
+		font-weight: 400;
+		font-size: 30px;
+		line-height: 42px;
+		text-transform: uppercase;
+	}
+}
+
+.p-40-30 {
+	padding: 40px 30px;
+}
+
+//Service Search
+
+.service-search {
+	padding: 44px 20px 44px 20px;
+	margin-bottom: 30px;
+}
+
+.service-form {
+	position: relative;
+	z-index: 1;
+	input {
+		border: none;
+		border-bottom: 1px solid #D9D9D9;
+		outline: none;
+		box-shadow: none;
+		width: 100%;
+		padding-bottom: 10px;
+		&::placeholder {
+			font-weight: 400;
+			font-size: 14px;
+			line-height: 22px;
+			text-transform: capitalize;
+			color: #8E8D8D;
+		}
+		&:focus {
+			outline: none;
+			box-shadow: none;
+		}
+	}
+	button {
+		border: none;
+		background: transparent;
+		position: absolute;
+		top: 40%;
+		right: 0;
+		transform: translate(-50%,-50%);
+	}
+}

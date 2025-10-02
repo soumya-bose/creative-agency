@@ -1,0 +1,132 @@
+/*-------------------------------------------------------
+49. Skill Progress css 
+---------------------------------------------------------*/
+
+//.progress-box {
+//	.chart {
+//		position: relative;
+//		display: inline-block;
+//		margin-bottom: 5px;
+//		span {
+//			position: absolute;
+//			top: 50%;
+//			left: 50%;
+//			transform: translate(-50%, -50%);
+//			display: inline-block;
+//			border-radius: 50%;
+//			text-align: center;
+//			color: var(--clr-body);
+//			font-size: 16px;
+//			font-weight: 400;
+//		}
+//	}
+//	h4 {
+//		text-transform: capitalize;
+//		margin-bottom: 0;
+//		line-height: 1.588;
+//		font-size: 16px;
+//		font-weight: 400;
+//		font-family: var(--font-2);
+//	}
+//}
+
+.progress-box {
+	.chart {
+		height: 140px;
+		width: 140px;
+		position: relative;
+		display: inline-block;
+		span {
+			position: absolute;
+			height: 90px;
+			width: 90px;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%);
+			border: 1px solid #ececec;
+			display: block;
+			border-radius: 50%;
+			text-align: center;
+			line-height: 90px;
+			color: var(--clr-def);
+			font-size: 2.2rem;
+			font-weight: 700;
+			&::before {
+				position: absolute;
+				content: '';
+				height: 160px;
+				width: 160px;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+				border: 1px solid #ececec;
+				border-radius: 50%;
+				z-index: -1;
+			}
+		}
+	}
+	h4 {
+		text-transform: capitalize;
+		margin-bottom: 0;
+		line-height: 1;
+		margin-top: 2.5rem;
+		font-weight: 700;
+	}
+}
+
+
+
+.progress-wpr {
+	.progress-box {
+		margin-bottom: 30px;
+		&:last-child {
+			margin-bottom: 0;
+		}
+		h5 {
+			font-weight: 400;
+			font-size: 18px;
+			line-height: 34px;
+			text-transform: capitalize;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+	}
+}
+
+.progress {
+    height: 4px;
+    --bs-progress-font-size: 0.75rem;
+    --bs-progress-bg: var(--clr-def);
+    --bs-progress-bar-bg: var(--clr-heading);
+	margin-bottom: 0rem;
+}
+
+.progress-cus-grid {
+	display: grid;
+	grid-template-columns: 190px 1fr;
+	grid-gap: 20px;
+}
+
+.progress-opt {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	li {
+		display: flex;
+		align-items: flex-start;
+		gap: 20px;
+		i {
+			margin-top: 5px;
+			color: var(--clr-def);
+		}
+		.progress-opt-text {
+			h5 {
+				margin-bottom: 10px;
+			}
+			p {
+				margin-bottom: 0;
+			}
+		}
+	}
+}

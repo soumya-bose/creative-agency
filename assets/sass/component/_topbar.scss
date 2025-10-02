@@ -1,0 +1,225 @@
+/*-------------------------------------------------------
+21. Topbar css 
+---------------------------------------------------------*/
+
+.top-bar-area {
+	padding: 10px 0;
+}
+
+//Bizos Topbar
+
+.top-left {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	.slogan-text {
+		font-family: var(--font-2);
+		font-size: 16px;
+		color: var(--clr-white);
+		a {
+			text-decoration: underline;
+			font-weight: 400;
+			color: var(--clr-white);
+		}
+	}
+}
+
+.top-right {
+	display: flex;
+	justify-content: flex-end;
+	.top-right-content {
+		display: flex;
+		align-items: center;
+		gap: 24px;
+		p {
+			color: var(--clr-white);
+			font-size: 14px;
+			font-weight: 500;
+			font-family: var(--font-2);
+			margin-bottom: 0;
+		}
+	}
+}
+
+//Old Css
+.top-box {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	color: var(--clr-heading);
+	margin-right: 20px;
+	padding-right: 20px;
+	border-right: 1px solid var(--clr-border);
+	&:last-child {
+		margin-right: 0px;
+		padding-right: 0px;
+		border-right: none;
+	}
+	i {
+		color: var(--clr-heading);
+	}
+	span {
+		display: block;
+		font-size: 15px;
+	}
+}
+
+.top-barshp {
+	position: absolute;
+	z-index: -1;
+	top: 0;
+	right: 0;
+}
+
+.topbar-before-off {
+	&::before {
+		display: none;
+	}
+}
+
+.top-box.top-location.hm-2 {
+	span {
+		font-size: 2rem;
+		letter-spacing: 1px;
+		&:first-letter {
+			text-transform: uppercase;
+		}
+	}
+}
+
+.top-box.top-login {
+	justify-content: flex-end;
+}
+
+.topbar-white {
+	.top-box {
+		color: var(--clr-white);
+		a {
+			color: var(--clr-white);
+		}
+		i {
+			color: var(--clr-white);
+		}
+	}
+}
+
+.top-social {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+	li {
+		a {
+			i {
+				color: var(--clr-white);
+				display: inline-block;
+				font-size: 16px;
+				transition: all .5s ease;
+				&:hover {
+					color: var(--clr-def);
+				}
+			}
+		}
+	}
+}
+
+//Top style 2
+
+.top-style-2 {
+	position: relative;
+	z-index: 1;
+	&::before {
+		position: absolute;
+		content: '';
+		background:  var(--clr-def-2);
+		width: 350px;
+		height: 100%;
+		z-index: -1;
+		top: 0;
+		left: 0;
+		clip-path: polygon(0 0, 95% 0, 100% 50%, 95% 100%, 0 100%, 0% 50%);
+	}
+	.top-right-content {
+		border-right: 0.5px solid rgba(255, 255, 255, 0.5);
+		margin-right: 40px;
+		padding-right: 40px;
+	}
+}
+
+.top-left-2-time-env {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	p {
+		font-weight: 300;
+		font-size: 14px;
+		line-height: 1;
+		text-transform: capitalize;
+		color: var(--clr-white);
+	}
+}
+
+.top-same-2 {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	p {
+		font-weight: 300;
+		font-size: 14px;
+		line-height: 1;
+		text-transform: capitalize;
+		color: var(--clr-white);
+	}
+}
+
+.top-social-menu {
+	gap: 30px;
+	li {
+		a {
+			font-weight: 400;
+			font-size: 14px;
+			line-height: 30px;
+			text-transform: capitalize;
+			color: rgba(255, 255, 255, 0.5);
+			transition: all .5s ease;
+			&:hover {
+				color: rgba(255, 255, 255, 1);
+			}
+		}
+	}
+}
+
+//Top Style 3
+
+.top-style-3 {
+	padding: 10px 120px;
+	.slogan-text {
+		color: #767676;
+		a {
+			color: #767676;
+		}
+	}
+	.top-social {
+		li {
+			a {
+				i {
+					color: var(--clr-black-1);
+				}
+			}
+		}
+	}
+	.top-same-2 {
+		p {
+			color: #767676;
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 1;
+			text-transform: capitalize;
+		}
+	}
+}
+
+.brrr {
+	border-right: 0.5px solid #767676;
+	margin-right: 20px;
+	padding-right: 20px;
+}

@@ -1,0 +1,233 @@
+/*-------------------------------------------------------
+37. Step css
+---------------------------------------------------------*/
+
+.w-proc-box {
+	.w-proc-up {
+		position: relative;
+		z-index: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin-bottom: 6rem;
+		.w-proc-number {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			height: 250px;
+			width: 250px;
+			border: 2px solid var(--clr-def);
+			border-radius: 50%;
+			.w-proc-value {
+				height: 220px;
+				width: 220px;
+				background: var(--clr-bg);
+				color: transparent; /* or set fill color */
+				-webkit-text-stroke: 2px var(--clr-def); /* stroke width + color */
+				border-radius: 50%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 180px;
+				line-height: 1;
+			}
+		}
+
+		.w-proc-icon {
+			position: absolute;
+			bottom: -30px;
+			left: 50%;
+			z-index: 1;
+			height: 110px;
+			width: 110px;
+			line-height: 90px;
+			text-align: center;
+			background: var(--clr-white);
+			border-radius: 50%;
+			border: 10px solid rgba(255, 107, 71, 0.3);
+			transform: translate(-50%,0);
+			svg {
+				width: 50px;
+				height: 50px;
+				fill: var(--clr-def);
+			}
+		}
+	}
+
+	.w-proc-btm {
+		text-align: center;
+		.heading-4 {
+		}
+
+		p {
+			padding: 0 3rem;
+		}
+	}
+}
+
+.w-proc-white-opacity {
+	position: relative;
+	z-index: 1;
+	&::before {
+		position: absolute;
+		content: '';
+		z-index: -1;
+		background: var(--clr-bg);
+		opacity: .94;
+		height: 100%;
+		width: 100%;
+		top: 0;
+		left: 0;
+	}
+}
+
+/* Root vars assumed present (from your theme) */
+
+/* Slider container */
+.my-slider {
+  --track-h: 6px;
+  --thumb: 22px;
+  --thumb-hit: 36px; /* bigger hit area */
+  --fill: var(--clr-def);
+  --fill2: var(--clr-def-2);
+  --track: var(--clr-eee);
+  --track-border: var(--clr-border);
+  --label: var(--clr-heading);
+  --text: var(--clr-body);
+
+  display: grid;
+  gap: .5rem;
+
+  &__label {
+    font: 700 0.9rem/1 var(--font-2);
+    color: var(--label);
+    letter-spacing: .02em;
+  }
+
+  &__wrap {
+    position: relative;
+    padding-block: .6rem; /* room for bubble */
+  }
+
+  /* Native range reset */
+  &__input {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: var(--thumb-hit);
+    background: transparent;
+    outline: none;
+    margin: 0;
+    cursor: pointer;
+  }
+
+  /* Track (base) */
+  &__input::-webkit-slider-runnable-track {
+    height: var(--track-h);
+    border-radius: 999px;
+    background:
+      linear-gradient(90deg, var(--fill), var(--fill2)) 0/var(--_fill,0%) 100% no-repeat,
+      linear-gradient(var(--track), var(--track));
+    border: 1px solid var(--track-border);
+  }
+  &__input::-moz-range-track {
+    height: var(--track-h);
+    border-radius: 999px;
+    background:
+      linear-gradient(90deg, var(--fill), var(--fill2)) 0/var(--_fill,0%) 100% no-repeat,
+      linear-gradient(var(--track), var(--track));
+    border: 1px solid var(--track-border);
+  }
+
+  /* Thumb */
+  &__input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: var(--thumb);
+    height: var(--thumb);
+    border-radius: 50%;
+    background: var(--clr-white);
+    border: 2px solid var(--fill);
+    box-shadow:
+      0 1px 2px rgba(var(--clr-heading-rgb), .06),
+      0 4px 12px rgba(var(--clr-heading-rgb), .12);
+    margin-top: calc((var(--track-h) - var(--thumb)) / 2);
+    position: relative;
+  }
+  &__input::-moz-range-thumb {
+    width: var(--thumb);
+    height: var(--thumb);
+    border-radius: 50%;
+    background: var(--clr-white);
+    border: 2px solid var(--fill);
+    box-shadow:
+      0 1px 2px rgba(var(--clr-heading-rgb), .06),
+      0 4px 12px rgba(var(--clr-heading-rgb), .12);
+  }
+
+  /* Focus ring */
+  &__input:focus-visible::-webkit-slider-thumb {
+    outline: 4px solid color-mix(in srgb, var(--fill) 30%, transparent);
+    outline-offset: 2px;
+  }
+  &__input:focus-visible::-moz-range-thumb {
+    box-shadow:
+      0 0 0 4px color-mix(in srgb, var(--fill) 30%, transparent),
+      0 1px 2px rgba(var(--clr-heading-rgb), .06),
+      0 4px 12px rgba(var(--clr-heading-rgb), .12);
+  }
+
+  /* Value bubble */
+  &__value {
+    --bubble-bg: var(--clr-black-3);
+    --bubble-fg: var(--clr-white);
+    position: absolute;
+    top: 0; /* sits above thumb */
+    translate: -50% -10px;
+    padding: .25rem .45rem;
+    font: 700 .75rem/1 var(--font-2);
+    color: var(--bubble-fg);
+    background: var(--bubble-bg);
+    border-radius: 6px;
+    pointer-events: none;
+    white-space: nowrap;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 50%; bottom: -5px;
+      translate: -50% 0;
+      border: 6px solid transparent;
+      border-top-color: var(--bubble-bg);
+    }
+  }
+
+  /* Ticks/labels */
+  &__ticks {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    font: 600 .72rem/1 var(--font-2);
+    color: var(--text);
+    opacity: .8;
+    > span { text-align: center; }
+  }
+
+  /* Disabled state */
+  &__input:disabled {
+    cursor: not-allowed;
+  }
+  &__input:disabled::-webkit-slider-runnable-track {
+    background:
+      linear-gradient(90deg, var(--clr-ccc), var(--clr-ddd)) 0/var(--_fill,0%) 100% no-repeat,
+      linear-gradient(var(--clr-eee), var(--clr-eee));
+  }
+  &__input:disabled::-webkit-slider-thumb {
+    border-color: var(--clr-ccc);
+    background: var(--clr-eee);
+  }
+  &__input:disabled ~ .my-slider__value {
+    opacity: .6;
+  }
+}
+
+

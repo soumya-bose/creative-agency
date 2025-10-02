@@ -1,0 +1,33 @@
+/*-------------------------------------------------------
+42. Benefit css 
+---------------------------------------------------------*/
+
+.ben-opt {
+	.why-opt-icon {
+		i {
+			svg {
+				g {
+					fill: var(--clr-def);
+				}
+			}
+		}
+	}
+}
+
+.ben-left-element {
+	img {
+		filter: brightness(.5);
+	}
+}
+
+.ben-ser {
+	background: var(--clr-bg);
+	padding: 6rem;
+	text-align: center;
+	h2 {
+		font-size: 50px;
+	}
+	p {
+		
+	}
+}

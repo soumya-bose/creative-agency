@@ -1,0 +1,570 @@
+/*-------------------------------------------------------
+09. BTN Css  fill="#0A0909" stroke="#0A0909"
+---------------------------------------------------------*/
+
+/*Theme Button New*/
+
+.btn-ve-price {
+	padding: 12px 22px;
+	background: var(--clr-def);
+	font-weight: 400;
+	font-size: 16px;
+	color: var(--clr-white);
+	font-family: var(--font-1);
+	display: inline-block;
+	letter-spacing: 0.01em;
+	line-height: 1;
+	transition: all .5s ease;
+	position: relative;
+	z-index: 1;
+	border-right: 1px solid var(--clr-heading);
+	border-bottom: 1px solid var(--clr-heading);
+	i {
+		display: inline-block;
+		padding-left: 7px;
+		svg {
+			fill: var(--clr-white);
+			stroke: var(--clr-white);
+			transition: all .5s ease;
+		}
+	}
+	&:hover {
+		background: var(--clr-heading);
+		color: var(--clr-white);
+		i {
+			svg {
+				fill: var(--clr-white);
+				stroke: var(--clr-white);
+				transform: rotate(45deg);
+			}
+		}
+	}
+}
+
+.btn-ve-thm {
+	padding: 12px 22px;
+	background: var(--clr-def);
+	font-weight: 400;
+	font-size: 16px;
+	color: var(--clr-white);
+	font-family: var(--font-1);
+	display: inline-block;
+	letter-spacing: 0.01em;
+	line-height: 1;
+	transition: all .5s ease;
+	border: none;
+	i {
+		display: inline-block;
+		padding-left: 7px;
+		svg {
+			fill: var(--clr-white);
+			stroke: var(--clr-white);
+			transition: all .5s ease;
+		}
+	}
+	&:hover {
+		background: var(--clr-heading);
+		color: var(--clr-white);
+		i {
+			svg {
+				fill: var(--clr-white);
+				stroke: var(--clr-white);
+				transform: rotate(45deg);
+			}
+		}
+	}
+}
+
+.btn-ve-thm-2 {
+	padding: 12px 22px;
+	background: var(--clr-def);
+	font-weight: 400;
+	font-size: 16px;
+	color: var(--clr-white);
+	font-family: var(--font-1);
+	display: inline-block;
+	letter-spacing: 0.01em;
+	line-height: 1;
+	transition: all .5s ease;
+	border: 2px solid transparent;
+	&:hover {
+		background: transparent;
+		color: var(--clr-white);
+		border: 2px solid var(--clr-white);
+	}
+}
+
+.btn-ve-global {
+	font-weight: 400;
+	font-size: 16px;
+	color: var(--clr-heading);
+	text-transform: capitalize;
+	font-family: var(--font-1);
+	border-bottom: 1px solid var(--clr-heading);
+	transition: all .5s ease;
+	&:hover {
+		color: var(--clr-heading);
+		i {
+			transform: rotate(-45deg);
+		}
+	}
+	i {
+		display: inline-block;
+		margin-left: 15px;
+		transition: all .5s ease;
+		svg {
+			fill: var(--clr-heading);
+		}
+	}
+}
+
+.btn-ve-hero {
+	font-weight: 400;
+	font-size: 16px;
+	color: var(--clr-white);
+	text-transform: capitalize;
+	font-family: var(--font-1);
+	border-bottom: 1px solid var(--clr-white);
+	transition: all .5s ease;
+	&:hover {
+		color: var(--clr-white);
+		i {
+			transform: rotate(-45deg);
+		}
+	}
+	i {
+		display: inline-block;
+		margin-left: 15px;
+		transition: all .5s ease;
+		svg {
+			fill: var(--clr-white);
+		}
+	}
+}
+
+.btn-ve-round {
+	font-weight: 400;
+	font-size: 24px;
+	line-height: 1;
+	padding: 12px 22px;
+	text-transform: capitalize;
+	color: var(--clr-white);
+	background: var(--clr-def);
+	font-family: var(--font-1);
+	border: 2px solid transparent;
+	border-radius: 50px;
+	transition: all .5s ease;
+	display: inline-block;
+	&:hover {
+		background: transparent;
+		color: var(--clr-white);
+		border: 2px solid var(--clr-def);
+	}
+}
+
+.btn-ve-black {
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 1;
+	padding: 12px 28px;
+	text-transform: capitalize;
+	color: var(--clr-white);
+	background: var(--clr-heading);
+	font-family: var(--font-1);
+	transition: all .5s ease;
+	display: inline-block;
+	border: 1px solid transparent;
+	&:hover {
+		background: transparent;
+		color: var(--clr-heading);
+		border: 1px solid var(--clr-heading);
+	}
+}
+
+/*Theme Button*/
+
+@mixin btn-style {
+	display: inline-block;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 700;
+	padding: 1.6rem 5rem;
+	background-color: var(--clr-def);
+	color: var(--clr-white);
+	border-radius: 0px;
+	border: none;
+	outline: none;
+	line-height: 1;
+	transition: all .5s ease;
+}
+
+.btn-transparent {
+	display: inline-block;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 600;
+	padding: 1.5rem 3.5rem;
+	background-color: transparent;
+	border: none;
+	color: var(--clr-white);
+	border-radius: 5px;
+	outline: 1px solid var(--clr-white)!important;
+	line-height: 1;
+	transition: all .5s ease;
+	&.btn-home-2 {
+		outline: 1px solid var(--clr-def)!important;
+		color: var(--clr-heading);
+	}
+	&:hover {
+		background-color: var(--clr-white);
+		color: var(--clr-heading);
+	}
+}
+
+.btn-transparent-md {
+	padding: 2rem 5.4rem;
+}
+
+.btn-1 {
+	@include btn-style;
+	i {
+		margin-left: 1rem;
+	}
+	&:hover {
+		background: var(--clr-def-2); 
+		color: var(--clr-white); 
+	}
+}
+
+.btn-2 {
+	display: inline-block;
+	padding: 2rem 4rem;
+	color: var(--clr-white);
+	border-radius: 4px;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 600;
+	border: none;
+	outline: none;
+	line-height: 1;
+	position: relative;
+	z-index: 1;
+	transition: all .5s ease; 
+	 &::before {
+		position: absolute;
+		content: '';
+		height: 100%;
+		width: 100%;
+		z-index: -1;
+		background: var(--clr-def);
+		opacity: 1;
+		border-radius: 4px;
+		top: 0;
+		left: 0;
+		transition: all .5s ease;
+		border-radius: 100px;
+	}
+	i {
+    	margin-left: 1rem; 
+	}
+	 &:hover {
+		background: var(--clr-black);
+		color: var(--clr-white); 
+		 &::before {
+			scale: 0;
+		}
+	}
+}
+
+.btn-3 {
+    font-weight: 600;
+    color: var(--clr-white);
+    border: none;
+    background: var(--clr-def);
+    padding: 0 3rem;
+    height: 50px;
+    display: inline-block;
+    line-height: 50px;
+	 &:hover {
+		background: var(--clr-black);
+		color: var(--clr-white); 
+		 &::before {
+			scale: 0;
+		}
+	}
+}
+
+.btn-4 {
+	display: inline-block;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 600;
+	padding: 1.5rem 3.5rem;
+	background-color: var(--clr-white);
+	border: none;
+	color: var(--clr-heading);
+	border-radius: 5px;
+	line-height: 1;
+	transition: all .5s ease;
+	&:hover {
+		background-color: var(--clr-def);
+		color: var(--clr-white);
+	}
+}
+
+.btn-5 {
+	display: inline-block;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 600;
+	padding: 2.5rem 5.5rem;
+	background-color: var(--clr-def);
+	color: var(--clr-white);
+	border-radius: 5px;
+	border: none;
+	outline: none;
+	line-height: 1;
+	transition: all .5s ease;
+	&:hover {
+		background-color: var(--clr-white); 
+		color: var(--clr-black); 
+	}
+}
+
+.btn-home-3 {
+    background: var(--clr-def);
+    border: none;
+    color: var(--clr-white);
+    height: 40px;
+    padding: 12px 16px 12px 16px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all .5s ease;
+}
+
+.btn-md {
+	padding: 2rem 5.4rem;
+}
+
+.btn-sm {
+	padding: 1.5rem 3.5rem;
+}
+
+.btn-second {
+	background-color: var(--clr-def-2);
+	border: 2px solid transparent;
+	&:hover {
+		border: 2px solid var(--clr-def);
+		background-color: var(--clr-def);
+	}
+}
+
+.btn-solar {
+	background-color: var(--clr-solar);
+	&:hover {
+		background-color: var(--clr-solar-2); 
+		color: var(--clr-white); 
+	}
+}
+
+.btn-gradient {
+	background: linear-gradient(90deg, #0072ff 0%, #00d4ff 100%);
+	&:hover {
+		background: var(--clr-def); 
+		color: var(--clr-white); 
+	}
+}
+
+.btn-circle {
+	border-radius: 100px;
+}
+
+.btn-border {
+	border: 2px solid var(--clr-white);
+	background-color: transparent;
+	color: var(--clr-white); 
+	&:hover {
+		background-color: var(--clr-def); 
+		color: var(--clr-heading); 
+		border: 2px solid var(--clr-def);
+	}
+}
+
+.btn-border-2 {
+	border: 2px solid var(--clr-heading);
+	color: var(--clr-heading);
+	background-color: transparent;
+	&:hover {
+		background-color: var(--clr-def); 
+		color: var(--clr-white); 
+		border: 2px solid var(--clr-def);
+	}
+}
+
+.btn-border-3 {
+	border: 2px solid var(--clr-heading);
+	color: var(--clr-heading);
+	background-color: transparent;
+	&:hover {
+		background-color: var(--clr-white); 
+		color: var(--clr-heading); 
+		border: 2px solid var(--clr-white);
+	}
+}
+
+.btn-black {
+	background-color: var(--clr-black);
+	color: var(--clr-white); 
+	&:hover {
+		background-color: var(--clr-white); 
+		color: var(--clr-black); 
+	}
+}
+
+.btn-black-2 {
+	color: var(--clr-white);
+	background-color: var(--clr-black);
+	border: 2px solid transparent;
+	&:hover {
+		background-color: var(--clr-white); 
+		color: var(--clr-black); 
+		border: 2px solid var(--clr-heading);
+	}
+}
+
+.btn-white {
+	background-color: var(--clr-white);
+	color: var(--clr-black); 
+	&:hover {
+		background-color: var(--clr-black); 
+		color: var(--clr-white); 
+	}
+}
+
+.btn-no-rad {
+	border-radius: 0;
+}
+
+.btn-sub {
+    height: 7rem;
+    width: 7rem;
+    border: none;
+    background-color: var(--clr-def);
+    border-radius: 2px;
+    outline: none;
+}
+
+//–– Timings & easings (keep as SCSS locals or promote to CSS vars) ––
+$slide-dur: 0.4s;
+$ripple-dur: 0.6s;
+$bounce-dur: 0.35s;
+$ease-out: ease-out;
+
+//–– Keyframes ––
+@keyframes slide-bg {
+  to { transform: scaleX(1); }
+}
+
+@keyframes draw-underline {
+  to {
+    width: 70%;
+    left: 15%;
+  }
+}
+
+@keyframes ripple-ring {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0.6;
+  }
+  80% {
+    transform: translate(-50%, -50%) scale(2);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.5);
+    opacity: 0;
+  }
+}
+
+@keyframes btn-bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-4px); }
+}
+
+//–– Button Liquid Morph Effect ––
+// Feel free to adjust padding, border‐radius, or durations as needed
+
+//–– Liquid Morph Link SCSS ––
+// Attach this to an <a> with class="btn--liquid"
+// Uses your CSS vars for colors & fonts; timings are SCSS locals
+
+// Timing locals (promote to CSS vars if you wish)
+$anim-duration-slide: 0.6s;
+$anim-duration-morph: 0.4s;
+$anim-ease: ease;
+
+// Keyframes
+@keyframes slide-fill {
+  to { transform: scaleX(1); }
+}
+
+// Link base
+.btn--liquid {
+	position: relative;
+	display: inline-block;
+	padding: 1.6rem 4.5rem;
+	font-family: var(--font-1);
+	font-size: 1.6rem;
+	color: var(--clr-black);
+	background: var(--clr-white);
+	text-decoration: none;
+	border: none;
+	border-radius: 10px;
+	overflow: hidden;
+	cursor: pointer;
+	transition:
+	border-radius $anim-duration-morph $anim-ease,
+	transform    $anim-duration-morph $anim-ease;
+	&.def {
+		color: var(--clr-white);
+		background: var(--clr-def);
+	}
+  // Liquid fill pseudo
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: conic-gradient(
+      from 180deg at 50% 50%,
+      var(--clr-def-2),
+      var(--clr-def),
+      var(--clr-def-2)
+    );
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform $anim-duration-slide $anim-ease;
+    z-index: 0;
+  }
+
+  // Label wrapper to stay atop
+  .btn__label {
+    position: relative;
+    z-index: 1;
+  }
+
+  // Hover / focus states
+  &:hover,
+  &:focus {
+	// shape morph + rotate
+	border-radius: 10px;
+	transform: rotate(12deg);
+	color: var(--clr-white);
+    // reveal liquid
+    &::before {
+      animation: slide-fill $anim-duration-slide $anim-ease forwards;
+    }
+  }
+}

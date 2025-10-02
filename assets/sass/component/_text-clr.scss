@@ -1,0 +1,43 @@
+/*-------------------------------------------------------
+24. Text COlor css 
+---------------------------------------------------------*/
+
+
+.text-solar {
+	color: var(--clr-solar);
+}
+
+.text-exo {
+	font-family: var(--font-exo);
+}
+
+.text-grad {
+	background: var(--clr-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-grad-2 {
+	background: var(--clr-gradient-2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-theme {
+	background: var(--clr-def);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-clr-theme {
+	color: var(--clr-def);
+}
+
+.font-size-14 {
+	font-size: 14px;
+}
+
+.text-white-80 {
+	color: var(--clr-white-80)!important;
+}
+

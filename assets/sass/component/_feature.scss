@@ -1,0 +1,63 @@
+/*-------------------------------------------------------
+41. Feature css
+---------------------------------------------------------*/
+
+.feature-box {
+	background-color: #e8f8ff;
+	padding: 25px 20px;
+	border-radius: 12px;
+	text-align: center;
+	transition: all 0.3s ease;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+	&:hover {
+		transform: translateY(-5px);
+		background-color: #dff3fd;
+		svg {
+			transform: scale(1.1);
+		}
+	}
+	h5 {
+		line-height: 24px;
+		text-transform: capitalize;
+		color: var(--clr-heading);
+		font-size: 18px;
+		font-weight: 600;
+	}
+	.feature-icon {
+		i {
+			display: inline-block;
+			svg {
+				width: 48px;
+				height: 48px;
+				transition: transform 0.3s ease;
+				g {
+					fill:  #007acc;
+				}
+			} 
+		} 
+	} 
+}
+
+
+/* --------------------------------------------------
+   Scroll-in animations
+   -------------------------------------------------- */
+
+.animate-on-scroll {
+	opacity: 0;
+	transform: translateY(30px);
+	will-change: opacity, transform;
+}
+.is-revealed {
+	opacity: 1 !important;
+	transform: translateY(0) !important;
+	transition: opacity .6s ease-out, transform .6s ease-out;
+}
+.feature {
+	margin: 100px auto; 
+	max-width: 400px; 
+	padding: 2rem; 
+	background: #f0f0f5;
+	border-radius: 8px; 
+}
+

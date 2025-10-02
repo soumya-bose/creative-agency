@@ -1,0 +1,149 @@
+/*-------------------------------------------------------
+22. Heading css 
+---------------------------------------------------------*/
+
+.sec-heading-1 {
+	font-size: 48px;
+    line-height: 1.2;
+    font-weight: 600;
+	text-transform: uppercase; 
+}
+
+.heading-1 {
+	font-size: 50px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.heading-light-1 {
+	font-size: 50px;
+    line-height: 1.2;
+	font-weight: 200;
+}
+
+.heading-2 {
+	font-size: 36px;
+	line-height: 1.2;
+	font-weight: 700;
+}
+
+.heading-light-2 {
+	font-size: 36px;
+	line-height: 1.2;
+	font-weight: 200;
+}
+
+.heading-3 {
+	font-size: 28px;
+	line-height: 1.2;
+	font-weight: 700;
+}
+
+.heading-light-3 {
+	font-size: 28px;
+	line-height: 1.2;
+	font-weight: 200;
+}
+
+.heading-4 {
+	font-size: 24px;
+	line-height: 1.2;
+	font-weight: 700;
+}
+
+.heading-light-4 {
+	font-size: 24px;
+	line-height: 1.2;
+	font-weight: 200;
+}
+
+.heading-5 {
+	font-size: 20px;
+	line-height: 1.2;
+	font-weight: 700;
+}
+
+.heading-light-5 {
+	font-size: 20px;
+	line-height: 1.2;
+	font-weight: 200;
+}
+
+.heading-6 {
+	font-size: 16px;
+	line-height: 1.2;
+	font-weight: 700;
+}
+
+.heading-light-6 {
+	font-size: 16px;
+	line-height: 1.2;
+	font-weight: 200;
+}
+
+.p-para {
+	font-size: 17px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
+.p-para-heading {
+	font-size: 17px;
+    line-height: 32px;
+    font-weight: 400;
+    color: var(--clr-heading);
+}
+
+.hero-title {
+	font-weight: 700;
+    font-size: 55px;
+    line-height: 1.1;
+    font-family: var(--font-1);
+	&.wh {
+		color: var(--clr-white);
+	}
+	&.blk {
+		color: var(--clr-heading);
+	}
+	&.def {
+		color: var(--clr-def);
+	}
+}
+
+.hero-title-light {
+	font-size: 55px;
+    line-height: 1.2;
+	font-weight: 300;
+	font-family: var(--font-1);
+	text-transform: capitalize;
+	&.wh {
+		color: var(--clr-white);
+	}
+	&.blk {
+		color: var(--clr-heading);
+	}
+	&.def {
+		color: var(--clr-def);
+	}
+}
+
+.hero-sub-title {
+	font-size: 2rem;
+	font-weight: 400;
+	line-height: 1.6;
+	display: inline-block;
+	font-family: var(--font-1);
+	&.wh {
+		color: var(--clr-white);
+	}
+	&.blk {
+		color: var(--clr-heading);
+	}
+	&.def-3 {
+		color: var(--clr-def);
+	}
+}
+
+
+
+

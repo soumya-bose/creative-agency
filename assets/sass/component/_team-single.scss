@@ -1,0 +1,113 @@
+/*-------------------------------------------------------
+47. Team Single css 
+---------------------------------------------------------*/
+
+.team-up-title {
+	font-weight: 400;
+	font-size: 30px;
+	line-height: 24px;
+	text-transform: uppercase;
+	margin-bottom: 5px;
+}
+
+.team-up-title-2 {
+	font-weight: 400;
+	font-size: 12px;
+	line-height: 24px;
+	text-transform: capitalize;
+}
+
+.team-single-up-list {
+	li {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		h6 {
+			font-family: var(--font-2);
+			font-style: normal;
+			font-weight: 700;
+			font-size: 16px;
+			line-height: 1;
+			margin-bottom: 0;
+		}
+		span {
+			display: inline-block;
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 1;
+			color: rgba(10, 9, 9, 0.8);
+		}
+	}
+}
+
+.pl-74 {
+	padding-left: 74px;
+}
+
+.mb-120 {
+	margin-bottom: 120px;
+}
+
+.team-single-social {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	li {
+		a {
+			i {
+				height: 40px;
+				width: 40px;
+				line-height: 40px;
+				text-align: center;
+				border-radius: 50%;
+				color: var(--clr-heading);
+				border: 1px solid rgba(var(--clr-heading-rgb),.20);
+				display: inline-block;
+				transition: all .5s ease;
+				&:hover {
+					background: var(--clr-heading);
+					color: var(--clr-white);
+					border: 1px solid var(--clr-heading);
+				}
+			}
+		}
+	}
+}
+
+.team-single-skill-bar {
+	.progress-wpr {
+		.progress-box {
+			h5 {
+				font-weight: 400;
+				font-size: 22px;
+				line-height: 30px;
+				color: #22252F;
+			}
+			.progress {
+				height: 10px;
+			}
+		}
+	}
+}
+
+.team-single-ttl {
+	font-weight: 400;
+	font-size: 30px;
+	line-height: 45px;
+	color: #22252F;
+}
+
+.team-single-contact {
+	.contact-form-com {
+		.input-style-2 {
+			background: rgba(var(--clr-heading-rgb),.03);
+			&::placeholder {
+				font-weight: 400;
+				font-size: 15px;
+				line-height: 1;
+				color: #818181;
+			}
+		}
+	}
+}
+
